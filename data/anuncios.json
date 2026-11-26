@@ -1,5 +1,19 @@
 [
  {
+  "id": "cj-45540876",
+  "source": "Custojusto",
+  "title": "Mercedes-Benz 190 Cdi - 02",
+  "price": 5900,
+  "year": 2002,
+  "km": null,
+  "region": "Vila Real",
+  "url": "https://www.custojusto.pt/vila-real/veiculos/carros-usados/carrinha/mercedes-benz-190-cdi-45540876",
+  "cat": "A rever",
+  "kind": "bom",
+  "hint": "Falta a motorização",
+  "first_seen": 1795707056
+ },
+ {
   "id": "cj-45538018",
   "source": "Custojusto",
   "title": "Mercedes-Benz 190 Cdi - 02",

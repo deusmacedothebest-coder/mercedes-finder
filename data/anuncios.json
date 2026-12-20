@@ -1,5 +1,47 @@
 [
  {
+  "id": "cj-45592585",
+  "source": "Custojusto",
+  "title": "Mercedes-Benz 190 E de 1993 nacional c/novo - 93",
+  "price": 7450,
+  "year": 1993,
+  "km": null,
+  "region": "Leiria",
+  "url": "https://www.custojusto.pt/leiria/veiculos/carros-usados/sedan/mercedes-benz-190-e-de-1993-na-45592585",
+  "cat": "A rever",
+  "kind": "bom",
+  "hint": "Falta a motorização",
+  "first_seen": 1797771461
+ },
+ {
+  "id": "cj-45115896",
+  "source": "Custojusto",
+  "title": "Plástico Genérico Mercedes-Benz Classe M (W163)  25 €",
+  "price": null,
+  "year": null,
+  "km": null,
+  "region": "",
+  "url": "https://www.custojusto.pt/aveiro/veiculos/pecas-acessorios/pecas-acessorios-carro/plastico-generico-mercedes-ben-45115896",
+  "cat": "A rever",
+  "kind": "bom",
+  "hint": "Falta a motorização",
+  "first_seen": 1797771461
+ },
+ {
+  "id": "cj-44637302",
+  "source": "Custojusto",
+  "title": "Manga De Eixo Trás Direita Mercedes-Benz 190 (W201  62 €",
+  "price": null,
+  "year": null,
+  "km": null,
+  "region": "",
+  "url": "https://www.custojusto.pt/aveiro/veiculos/pecas-acessorios/pecas-acessorios-carro/manga-de-eixo-tras-direita-mer-44637302",
+  "cat": "A rever",
+  "kind": "bom",
+  "hint": "Falta a motorização",
+  "first_seen": 1797771461
+ },
+ {
   "id": "cj-45589631",
   "source": "Custojusto",
   "title": "Mercedes-Benz 190 W201 - 91",
